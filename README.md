@@ -74,3 +74,4 @@ And in the **Footer Code**:
 ```
 
 (The script is safe to load twice — it only mounts into elements that exist.)
+# embed-demo
